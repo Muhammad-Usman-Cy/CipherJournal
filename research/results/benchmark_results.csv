@@ -1,0 +1,4 @@
+entries,index_rows,index_build_ms,plaintext_scan_median_ms,plaintext_scan_p95_ms,encrypted_index_lookup_median_ms,encrypted_index_lookup_p95_ms,client_token_median_ms,index_bytes,plaintext_keyword_bytes,index_to_plaintext_keyword_ratio,average_results,average_response_identifier_bytes
+100,2000,33.3442,0.0467,0.0512,0.0112,0.0336,0.0029,536576,24000,22.357333333333333,3.7,108.4
+1000,20000,394.6365,0.26835,0.35,0.033100000000000004,0.0906,0.0034,5275648,240000,21.981866666666665,40.04,544.48
+10000,200000,14878.0346,3.4363,6.7635,0.26625,0.386,0.0026,54591488,2400000,22.746453333333335,398.54,4846.48

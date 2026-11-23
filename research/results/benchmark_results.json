@@ -1,0 +1,88 @@
+{
+  "generated_at": "2026-11-22T19:30:33.008690+00:00",
+  "environment": {
+    "platform": "Windows-11-10.0.26200-SP0",
+    "python": "3.12.10",
+    "processor": "Intel64 Family 6 Model 186 Stepping 3, GenuineIntel",
+    "logical_cpus": 12,
+    "sqlite": "3.49.1"
+  },
+  "method": {
+    "seed": 3002,
+    "keywords_per_entry": 20,
+    "vocabulary_size": 500,
+    "queries_per_dataset": 50,
+    "notes": "Plaintext search scans in-memory keyword lists. Encrypted search uses a parameterized SQLite equality query over HMAC-SHA-256 tokens. Client token generation is reported separately."
+  },
+  "microbenchmarks": {
+    "argon2id_64mib_3_iterations_ms": {
+      "median": 268.5638,
+      "p95": 339.8273,
+      "samples": 5
+    },
+    "aes_256_gcm_encrypt_2kib_ms": {
+      "median": 0.0026,
+      "p95": 0.0076,
+      "samples": 1000
+    },
+    "aes_256_gcm_decrypt_2kib_ms": {
+      "median": 0.0031,
+      "p95": 0.0052,
+      "samples": 1000
+    },
+    "hmac_sha256_token_ms": {
+      "median": 0.0033,
+      "p95": 0.01,
+      "samples": 10000
+    },
+    "aes_binary_overhead_bytes": 28,
+    "aes_base64_overhead_for_2kib_bytes": 720
+  },
+  "datasets": [
+    {
+      "entries": 100,
+      "index_rows": 2000,
+      "index_build_ms": 33.3442,
+      "plaintext_scan_median_ms": 0.0467,
+      "plaintext_scan_p95_ms": 0.0512,
+      "encrypted_index_lookup_median_ms": 0.0112,
+      "encrypted_index_lookup_p95_ms": 0.0336,
+      "client_token_median_ms": 0.0029,
+      "index_bytes": 536576,
+      "plaintext_keyword_bytes": 24000,
+      "index_to_plaintext_keyword_ratio": 22.357333333333333,
+      "average_results": 3.7,
+      "average_response_identifier_bytes": 108.4
+    },
+    {
+      "entries": 1000,
+      "index_rows": 20000,
+      "index_build_ms": 394.6365,
+      "plaintext_scan_median_ms": 0.26835,
+      "plaintext_scan_p95_ms": 0.35,
+      "encrypted_index_lookup_median_ms": 0.033100000000000004,
+      "encrypted_index_lookup_p95_ms": 0.0906,
+      "client_token_median_ms": 0.0034,
+      "index_bytes": 5275648,
+      "plaintext_keyword_bytes": 240000,
+      "index_to_plaintext_keyword_ratio": 21.981866666666665,
+      "average_results": 40.04,
+      "average_response_identifier_bytes": 544.48
+    },
+    {
+      "entries": 10000,
+      "index_rows": 200000,
+      "index_build_ms": 14878.0346,
+      "plaintext_scan_median_ms": 3.4363,
+      "plaintext_scan_p95_ms": 6.7635,
+      "encrypted_index_lookup_median_ms": 0.26625,
+      "encrypted_index_lookup_p95_ms": 0.386,
+      "client_token_median_ms": 0.0026,
+      "index_bytes": 54591488,
+      "plaintext_keyword_bytes": 2400000,
+      "index_to_plaintext_keyword_ratio": 22.746453333333335,
+      "average_results": 398.54,
+      "average_response_identifier_bytes": 4846.48
+    }
+  ]
+}
