@@ -4,7 +4,7 @@
   "buildCommand": "npm --prefix frontend ci && VITE_API_URL=/api npm --prefix frontend run build",
   "functions": {
     "vercel_app.py": {
-      "includeFiles": "frontend/dist/**"
+      "includeFiles": "{backend/app,frontend/dist}/**"
     }
   }
 }
