@@ -238,7 +238,8 @@ The comparison is methodological, not a universal claim. The plaintext baseline 
 
 `docker-compose.yml` runs PostgreSQL, the API, and the static frontend. `deployment/render.yaml` is a hosting blueprint. See [deployment/README.md](deployment/README.md) for the exact variables and same-site cookie recommendation.
 
-No public deployment or GitHub URL is claimed. Those steps require the team's hosting and source-control accounts.
+The repository also includes Vercel configuration for serving the browser and
+API on one HTTPS origin with managed PostgreSQL. See the deployment guide for setup.
 
 ## Recovery, password change, and rotation
 

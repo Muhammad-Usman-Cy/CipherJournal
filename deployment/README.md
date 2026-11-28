@@ -2,6 +2,21 @@
 
 The repository contains separate production containers for the API and browser client. The included Render blueprint creates both services and PostgreSQL, but it has not been deployed because no hosting credentials or target account were supplied.
 
+## Vercel
+
+Import the repository with its root directory set to the repository root. The
+checked-in Vercel configuration selects FastAPI and builds the Vite UI as part
+of deployment. The browser and API share one HTTPS origin.
+
+Attach a managed PostgreSQL database, such as Neon from the Vercel Marketplace,
+and set its connection string as the project secret `DATABASE_URL` for
+production. Use a separate database for previews if deploying them. The Vercel
+entry point enables Secure and SameSite=Lax cookies by default. Local SQLite
+data is excluded from the upload.
+
+After deployment, check `/api/health`, then register a demo account, save an
+entry, search for a word from it, and check persistence after signing in again.
+
 ## Required production settings
 
 - `DATABASE_URL`: PostgreSQL connection string.
